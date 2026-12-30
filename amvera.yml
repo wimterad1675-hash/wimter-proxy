@@ -1,0 +1,11 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 20
+build:
+  skip: true
+run:
+  scriptName: index.js
+  containerPort: 3000
+  
